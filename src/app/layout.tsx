@@ -31,7 +31,7 @@ const mono = JetBrains_Mono({
 });
 
 // Use the public production domain for canonical URLs and social cards.
-const CANONICAL_SITE_URL = "https://portfolio-tau-taupe.vercel.app";
+const CANONICAL_SITE_URL = "https://portfolio-three-rose-xayr40pc8e.vercel.app";
 
 // Resolve the canonical site URL for absolute OG/Twitter/canonical links.
 // Accepts NEXT_PUBLIC_SITE_URL with or without a protocol, falls back to the
